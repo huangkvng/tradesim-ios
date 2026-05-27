@@ -1,0 +1,35 @@
+# OS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.pbxuser
+!default.pbxuser
+
+# Swift Package Manager
+.swiftpm/
+Package.resolved
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# Next.js (for Web/ subfolder if used)
+**/.next/
+**/node_modules/
+**/out/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
